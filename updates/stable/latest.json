@@ -1,15 +1,15 @@
 {
     "schema":  3,
     "channel":  "stable",
-    "version":  "2.0.11",
+    "version":  "2.0.12",
     "platform":  "windows-x64",
-    "released_at":  "2026-11-17T15:54:50Z",
-    "notes":  "Aggiornamento traduzione AI Claude/ChatGPT",
+    "released_at":  "2026-12-15T11:28:54Z",
+    "notes":  "Sistemato drag and drop",
     "artifact":  {
-                     "url":  "https://github.com/RedescoProgettiSoftware/PWA_Release/releases/download/v2.0.11/VerbaleIspezione-2.0.11-win-x64.viupdate",
-                     "filename":  "VerbaleIspezione-2.0.11-win-x64.viupdate",
-                     "size":  29092900,
-                     "sha256":  "5b18b6f5dc0e1ea925de818a7f5816c11d27e38cd5f086a433e1cf3398571a85",
+                     "url":  "https://github.com/Organizzazione-Redesco-Sviluppo/PWA_Release/releases/download/v2.0.12/VerbaleIspezione-2.0.12-win-x64.viupdate",
+                     "filename":  "VerbaleIspezione-2.0.12-win-x64.viupdate",
+                     "size":  29092388,
+                     "sha256":  "1c9522d568ae59c8258daadbc6df7eaaa9b6a03949948c0ff95fc44b584a80d8",
                      "encryption":  {
                                         "algorithm":  "AES-256-GCM",
                                         "key_id":  "verbale-ispezione-508e5672c919bd13"
@@ -17,7 +17,7 @@
                      "signature":  {
                                        "algorithm":  "Ed25519",
                                        "scope":  "artifact-v1",
-                                       "value":  "job8Ccijmoq4tBM4iwaVSD3pvLpWGBfMnYTyWOtXQvJSpet+xE8otLpo8itAl89qcY73yQ26CvUJ4MvGY0XuBw=="
+                                       "value":  "NgWoj2yR8wDxSHbb872Safvm80bVDKHcp/A5cDNLBy0sp+V7DdMPPNf5kpzHqszs//Un0bTg04VpTFsddM7JDw=="
                                    }
                  }
 }
