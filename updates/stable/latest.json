@@ -1,15 +1,15 @@
 {
     "schema":  3,
     "channel":  "stable",
-    "version":  "2.0.12",
+    "version":  "2.0.13",
     "platform":  "windows-x64",
-    "released_at":  "2026-12-15T11:28:54Z",
-    "notes":  "Sistemato drag and drop",
+    "released_at":  "2026-12-17T11:01:29Z",
+    "notes":  "Sistemato bug traduzione AI",
     "artifact":  {
-                     "url":  "https://github.com/Organizzazione-Redesco-Sviluppo/PWA_Release/releases/download/v2.0.12/VerbaleIspezione-2.0.12-win-x64.viupdate",
-                     "filename":  "VerbaleIspezione-2.0.12-win-x64.viupdate",
+                     "url":  "https://github.com/Organizzazione-Redesco-Sviluppo/PWA_Release/releases/download/v2.0.13/VerbaleIspezione-2.0.13-win-x64.viupdate",
+                     "filename":  "VerbaleIspezione-2.0.13-win-x64.viupdate",
                      "size":  29092388,
-                     "sha256":  "1c9522d568ae59c8258daadbc6df7eaaa9b6a03949948c0ff95fc44b584a80d8",
+                     "sha256":  "2a5cee2b15f0a2b2f7ba34f2e121c18450694e5aefe359d9e2d7ff7af77721ee",
                      "encryption":  {
                                         "algorithm":  "AES-256-GCM",
                                         "key_id":  "verbale-ispezione-508e5672c919bd13"
@@ -17,7 +17,7 @@
                      "signature":  {
                                        "algorithm":  "Ed25519",
                                        "scope":  "artifact-v1",
-                                       "value":  "NgWoj2yR8wDxSHbb872Safvm80bVDKHcp/A5cDNLBy0sp+V7DdMPPNf5kpzHqszs//Un0bTg04VpTFsddM7JDw=="
+                                       "value":  "pdPIz5+DIPYEAk7qHNtz0fhrNh7keb2niCaaqrtIFHNYmKsTf7B7OEbl6QpAxwWvd5yBqrtX9IRqVtye1lj4Cg=="
                                    }
                  }
 }
